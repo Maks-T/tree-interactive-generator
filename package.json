@@ -1,0 +1,17 @@
+{
+  "name": "tree-interactive",
+  "version": "1.0.0",
+  "description": "Интерактивный генератор дерева каталогов",
+  "main": "tree-interactive.js",
+  "bin": {
+    "tree-interact": "./tree-interactive.js",
+    "treei": "./tree-interactive.js"
+  },
+  "scripts": {
+    "start": "node tree-interactive.js",
+    "cli": "node tree-interactive.js"
+  },
+  "keywords": ["tree", "directory", "interactive", "cli"],
+  "author": "",
+  "license": "MIT"
+}

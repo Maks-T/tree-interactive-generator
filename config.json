@@ -1,0 +1,14 @@
+{
+  "rootDir": "d:\\Projects\\ligronBitrix\\",
+  "excludes": [
+    "bitrix",
+    ".git",
+    ".idea",
+    "node_modules",
+    "scss",
+    "docker"
+  ],
+  "showFiles": true,
+  "maxDepth": "unlimited",
+  "outputFile": "tree_output.txt"
+}
